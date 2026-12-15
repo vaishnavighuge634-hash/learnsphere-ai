@@ -1,6 +1,7 @@
 import logging
 import os
 import sys
+import threading
 from contextlib import asynccontextmanager
 from pathlib import Path
 from dotenv import load_dotenv
@@ -56,6 +57,7 @@ logger = logging.getLogger("learnsphere.backend")
 
 EMBEDDING_DIMENSION = 384
 _gemini_client = None
+_vector_db_lock = threading.Lock()
 
 
 def get_allowed_origins() -> list[str]:
@@ -77,25 +79,27 @@ def get_allowed_origins() -> list[str]:
 
 def ensure_vector_db_ready() -> None:
     """Ensure ChromaDB is populated on fresh cloud deployments without modifying existing DBs."""
-    vector_db_path = PROJECT_ROOT / "vector_db"
-    try:
-        if vector_db_path.is_dir():
-            collection = get_chroma_collection()
-            count = collection.count()
-            if count > 0:
-                logger.info("ChromaDB ready with %d existing indexed records.", count)
-                return
-    except Exception as error:
-        logger.warning("ChromaDB not initialized yet (%s). Checking chunks/...", error)
+    with _vector_db_lock:
+        vector_db_path = PROJECT_ROOT / "vector_db"
+        try:
+            if vector_db_path.is_dir():
+                collection = get_chroma_collection()
+                count = collection.count()
+                if count > 0:
+                    logger.info("ChromaDB ready with %d existing indexed records.", count)
+                    return
+        except Exception as error:
+            logger.warning("ChromaDB not initialized yet (%s). Checking chunks/...", error)
 
-    if (PROJECT_ROOT / "chunks").is_dir():
-        logger.info("Building ChromaDB index from chunks/ for production startup...")
-        create_embeddings_and_index()
+        if (PROJECT_ROOT / "chunks").is_dir():
+            logger.info("Building ChromaDB index from chunks/ for production startup...")
+            create_embeddings_and_index()
 
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
-    ensure_vector_db_ready()
+    # Initialize in background so /health responds immediately on cloud cold starts
+    threading.Thread(target=ensure_vector_db_ready, daemon=True).start()
     yield
 
 
