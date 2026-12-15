@@ -1,5 +1,6 @@
 const RAW_BASE_URL =
-  import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:8000';
+  import.meta.env.VITE_API_BASE_URL ||
+  (import.meta.env.DEV ? 'http://127.0.0.1:8000' : '');
 
 export const API_BASE_URL = RAW_BASE_URL.replace(/\/+$/, '');
 
@@ -59,6 +60,12 @@ async function parseErrorDetail(response) {
 }
 
 async function fetchWithTimeout(url, options = {}, timeoutMs = STATS_TIMEOUT_MS) {
+  if (!API_BASE_URL) {
+    throw new Error(
+      'Backend API URL (VITE_API_BASE_URL) is not configured for production.'
+    );
+  }
+
   const controller = new AbortController();
   const timerId = setTimeout(() => controller.abort(), timeoutMs);
 
