@@ -1,0 +1,8 @@
+[
+  {
+    "chunk_id": "SQL_DISTINCT_statement_explainin…_a4f3415a_chunk_001",
+    "source_file": "SQL_DISTINCT_statement_explainin…_a4f3415a.txt",
+    "chunk_index": 1,
+    "text": "Want to remove duplicates from your SQL results? Use the Select Distinct statement. It returns only unique values from a column. Notice how the duplicate rows fade away, leaving you leaving you with just a list of unique cities."
+  }
+]

@@ -1,0 +1,1 @@
+Sequel stands for Structured Query Language. It's how we talk to databases. Imagine a database as a collection of tables, with rows and columns. To get data, we use a select query, like Select Name from Users.

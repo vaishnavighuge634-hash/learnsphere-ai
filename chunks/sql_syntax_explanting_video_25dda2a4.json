@@ -1,0 +1,8 @@
+[
+  {
+    "chunk_id": "sql_syntax_explanting_video_25dda2a4_chunk_001",
+    "source_file": "sql_syntax_explanting_video_25dda2a4.txt",
+    "chunk_index": 1,
+    "text": "To retrieve data with SQL, start with the select statement, followed by the column names. Next, use From to specify your table, and add Where to filter conditions. And that is your basic query."
+  }
+]

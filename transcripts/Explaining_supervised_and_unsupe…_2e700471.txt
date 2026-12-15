@@ -1,0 +1,1 @@
+Machine learning comes in two main types. Supervised learning uses labeled data. Think of it like learning with a teacher. Unsupervised learning finds hidden patterns. In data without any labels.

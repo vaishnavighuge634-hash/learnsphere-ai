@@ -1,0 +1,8 @@
+[
+  {
+    "chunk_id": "Explain_common_SQL_commands_3ef41116_chunk_001",
+    "source_file": "Explain_common_SQL_commands_3ef41116.txt",
+    "chunk_index": 1,
+    "text": "Sequel uses four main commands. Select Retrieves Data from a database. Insert adds new records into a table. Update modifies existing data safely, and delete removes specific rows. Master these."
+  }
+]

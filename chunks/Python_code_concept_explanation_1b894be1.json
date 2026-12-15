@@ -1,0 +1,8 @@
+[
+  {
+    "chunk_id": "Python_code_concept_explanation_1b894be1_chunk_001",
+    "source_file": "Python_code_concept_explanation_1b894be1.txt",
+    "chunk_index": 1,
+    "text": "Let's learn about Python F strings. Say we have a name variable Alice and an age variable set to 25. To combine them, add an F before your string, then put variables in curly braces. Print it and Python instance sets the values. It is that easy."
+  }
+]

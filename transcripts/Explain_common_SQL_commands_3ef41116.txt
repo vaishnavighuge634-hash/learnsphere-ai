@@ -1,0 +1,1 @@
+Sequel uses four main commands. Select Retrieves Data from a database. Insert adds new records into a table. Update modifies existing data safely, and delete removes specific rows. Master these.

@@ -1,0 +1,1 @@
+An ML pipeline automates the workflow. First, we ingest and clean the raw data. Next, we engineer key features. After training, we evaluate its performance. Finally, we deploy it to production. Creating a

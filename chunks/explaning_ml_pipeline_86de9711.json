@@ -1,0 +1,8 @@
+[
+  {
+    "chunk_id": "explaning_ml_pipeline_86de9711_chunk_001",
+    "source_file": "explaning_ml_pipeline_86de9711.txt",
+    "chunk_index": 1,
+    "text": "An ML pipeline automates the workflow. First, we ingest and clean the raw data. Next, we engineer key features. After training, we evaluate its performance. Finally, we deploy it to production. Creating a"
+  }
+]

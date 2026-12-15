@@ -1,0 +1,1 @@
+To retrieve data with SQL, start with the select statement, followed by the column names. Next, use From to specify your table, and add Where to filter conditions. And that is your basic query.

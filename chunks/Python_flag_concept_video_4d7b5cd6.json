@@ -1,0 +1,8 @@
+[
+  {
+    "chunk_id": "Python_flag_concept_video_4d7b5cd6_chunk_001",
+    "source_file": "Python_flag_concept_video_4d7b5cd6.txt",
+    "chunk_index": 1,
+    "text": "Today we're learning about flags in Python. A flag is just a Boolean variable. It tracks if a condition has been met. Here, we start with secret. When we find secret, we flip it to true. Then, and check our flag. It's a simple way to control flow."
+  }
+]

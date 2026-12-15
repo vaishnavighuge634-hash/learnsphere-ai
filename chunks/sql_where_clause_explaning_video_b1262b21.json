@@ -1,0 +1,8 @@
+[
+  {
+    "chunk_id": "sql_where_clause_explaning_video_b1262b21_chunk_001",
+    "source_file": "sql_where_clause_explaning_video_b1262b21.txt",
+    "chunk_index": 1,
+    "text": "Want to filter data in SQL? Use the Wear clause. Imagine you have a table of users. By adding Wear Country equals Spain, you filter out everything else, leaving only rows that match. Simple as that."
+  }
+]

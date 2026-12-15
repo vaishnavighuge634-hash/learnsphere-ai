@@ -1,0 +1,1 @@
+Want to filter data in SQL? Use the Wear clause. Imagine you have a table of users. By adding Wear Country equals Spain, you filter out everything else, leaving only rows that match. Simple as that.

@@ -1,0 +1,1 @@
+Think of a variable as a labeled box. You give it a name, like message, and store some data inside it, like the text Hello World. When you print message, Python looks inside that box, and shows you what is held there. And that's all there is to it.

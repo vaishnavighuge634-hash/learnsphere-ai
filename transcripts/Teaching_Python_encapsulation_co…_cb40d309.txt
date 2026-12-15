@@ -1,0 +1,1 @@
+In capsulation and Python is simple. It bundles data and methods together, while hiding internal details from direct access. By using double-unst, we make attributes private and in-accessible outside. Use getter and setter methods instead, keeping your-

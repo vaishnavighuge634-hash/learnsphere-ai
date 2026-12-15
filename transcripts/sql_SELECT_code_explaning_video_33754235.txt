@@ -1,0 +1,1 @@
+Ever wondered how to get data from a database? It all starts with a select statement. Select tells the database which columns you want, then from specifies the table to look in. And just like that, you get your results. That is

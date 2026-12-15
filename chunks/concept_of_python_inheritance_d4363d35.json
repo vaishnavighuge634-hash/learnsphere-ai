@@ -1,0 +1,8 @@
+[
+  {
+    "chunk_id": "concept_of_python_inheritance_d4363d35_chunk_001",
+    "source_file": "concept_of_python_inheritance_d4363d35.txt",
+    "chunk_index": 1,
+    "text": "In Python, inheritance lets us create a new class based on an existing one. We start with a base class like Animal, and create a derived class that inherits its features. This makes your code so much more reusable."
+  }
+]

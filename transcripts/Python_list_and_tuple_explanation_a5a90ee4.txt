@@ -1,0 +1,1 @@
+Python lists and tuples are super simple. Think of a list like a changeable box. You can swap out any item anytime. Once created, you cannot change it. Lists change, tuples stay fixed.

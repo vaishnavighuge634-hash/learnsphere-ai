@@ -1,0 +1,8 @@
+[
+  {
+    "chunk_id": "sql_basic_concept_explanation_db8389cd_chunk_001",
+    "source_file": "sql_basic_concept_explanation_db8389cd.txt",
+    "chunk_index": 1,
+    "text": "Sequel stands for Structured Query Language. It's how we talk to databases. Imagine a database as a collection of tables, with rows and columns. To get data, we use a select query, like Select Name from Users."
+  }
+]

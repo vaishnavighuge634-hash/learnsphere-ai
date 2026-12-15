@@ -1,0 +1,1 @@
+Want to remove duplicates from your SQL results? Use the Select Distinct statement. It returns only unique values from a column. Notice how the duplicate rows fade away, leaving you leaving you with just a list of unique cities.

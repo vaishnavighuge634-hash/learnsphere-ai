@@ -1,0 +1,8 @@
+[
+  {
+    "chunk_id": "Teaching_Python_encapsulation_co…_cb40d309_chunk_001",
+    "source_file": "Teaching_Python_encapsulation_co…_cb40d309.txt",
+    "chunk_index": 1,
+    "text": "In capsulation and Python is simple. It bundles data and methods together, while hiding internal details from direct access. By using double-unst, we make attributes private and in-accessible outside. Use getter and setter methods instead, keeping your-"
+  }
+]

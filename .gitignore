@@ -1,0 +1,32 @@
+# Environment variables and API keys (never commit secrets)
+.env
+.env.*
+!.env.example
+!frontend/.env.example
+*.key
+*.pem
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Large media, local backups, and generated vector database files
+videos/
+audios/
+vector_db/
+backups/
+imports/
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
